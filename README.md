@@ -1,3 +1,8 @@
+> [!WARNING]
+> **Archived. This flow does not work with accounts on MEE 2.2.0 or later.** The node builds the supertransaction merkle leaves as EIP-712 hashes for those accounts, while the gas tank (MEE 2.0.0) validator checks the legacy leaf, so the gas tank's payment userOp fails with `AA24 signature error`.
+>
+> To sponsor gas with your own infrastructure, run your own MEE node with sponsorship: [bcnmy/mee-node-deployment](https://github.com/bcnmy/mee-node-deployment#sponsorship).
+
 # self-hosted-sponsorship
 
 This repository demonstrates how to setup the self hosted multichain sponsorship service for MEE stack.
